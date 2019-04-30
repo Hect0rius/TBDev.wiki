@@ -1,0 +1,1 @@
+Released under the category license as free to use as you please copy and rewrite but always link back here if you can for original information and resources.
